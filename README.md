@@ -56,13 +56,17 @@ locker-app/
 
 ## Environment Configuration
 
-Create or update `.env` in the project root:
+Create or update `.env` in the project root.
+
+Example template:
 
 ```env
-VERACRYPT_CONTAINER="D:\\SRG_D\\SecureData.hc"
+VERACRYPT_CONTAINER="D:\\Path\\To\\YourContainer.hc"
 VERACRYPT_DRIVE="S"
 AUTO_LOCK_SECONDS="300"
 ```
+
+Replace `D:\\Path\\To\\YourContainer.hc` with your actual VeraCrypt container path.
 
 Meaning:
 - `VERACRYPT_CONTAINER`: path to your `.hc` VeraCrypt container

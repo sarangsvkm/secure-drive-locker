@@ -106,13 +106,15 @@ This keeps the main user screen small and avoids technical details that are not 
 
 The application reads configuration from `.env`.
 
-Example:
+Example template:
 
 ```env
-VERACRYPT_CONTAINER="D:\\SRG_D\\SecureData.hc"
+VERACRYPT_CONTAINER="D:\\Path\\To\\YourContainer.hc"
 VERACRYPT_DRIVE="S"
 AUTO_LOCK_SECONDS="300"
 ```
+
+Replace the sample container path with the actual `.hc` file path used on the target system.
 
 ### Configuration Meaning
 
