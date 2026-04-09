@@ -1,0 +1,22 @@
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="184" y1="152" x2="840" y2="872" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#7DD3FC"/>
+      <stop offset="1" stop-color="#1D4ED8"/>
+    </linearGradient>
+    <linearGradient id="plate" x1="312" y1="462" x2="712" y2="742" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#EEF7FF"/>
+      <stop offset="1" stop-color="#C7DBFF"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" rx="240" fill="#08111F"/>
+  <circle cx="780" cy="240" r="164" fill="#38BDF8" fill-opacity="0.18"/>
+  <rect x="148" y="148" width="728" height="728" rx="196" fill="url(#bg)"/>
+  <rect x="284" y="438" width="456" height="288" rx="76" fill="url(#plate)"/>
+  <path d="M384 438V374C384 303.307 441.307 246 512 246C582.693 246 640 303.307 640 374V438" stroke="#EEF7FF" stroke-width="52" stroke-linecap="round"/>
+  <path d="M512 500C455.122 500 409 546.122 409 603V685C409 688.102 411.398 690.796 414.488 691.164L512 702L609.512 691.164C612.602 690.796 615 688.102 615 685V603C615 546.122 568.878 500 512 500Z" fill="#123A8F"/>
+  <path d="M512 534C478.863 534 452 560.863 452 594V641C452 644.102 454.398 646.796 457.488 647.164L512 653L566.512 647.164C569.602 646.796 572 644.102 572 641V594C572 560.863 545.137 534 512 534Z" fill="#08111F"/>
+  <path d="M512 548L611 587V646C611 713.635 568.226 773.891 512 794C455.774 773.891 413 713.635 413 646V587L512 548Z" stroke="#EEF7FF" stroke-width="36" stroke-linejoin="round"/>
+  <path d="M512 605V683" stroke="#7DD3FC" stroke-width="34" stroke-linecap="round"/>
+  <circle cx="512" cy="581" r="24" fill="#7DD3FC"/>
+</svg>
